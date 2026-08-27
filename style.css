@@ -1,0 +1,38 @@
+/*element selector*/
+body{
+    background-color: rgb(249, 147, 235);
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(39, 36, 36);
+    padding: 30px;
+}
+
+h1{
+    text-align: center;
+    font-size: 32px;
+}
+
+h2{
+    color: rgb(204, 69, 191);
+    background-color: antiquewhite;
+    font-size: 20px;
+}
+
+p{
+    font-size: 18px;
+}
+
+/*id selector*/
+#judul{
+    color: rgb(90, 95, 231);
+}
+
+/*class selector*/
+.hobi{
+    color: rgb(53, 74, 112);
+    font-weight: bold;
+}
+
+.motto{
+    color: darkslateblue;
+    font-style: italic;
+}
